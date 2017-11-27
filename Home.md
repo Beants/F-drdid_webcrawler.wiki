@@ -1,0 +1,3 @@
+# Welcome to the F-drdid_webcrawler wiki!
+### 项目简介
+爬取f-droid网站上的APP的开源信息，其中包括APP的名字、历代版本以及对应的签名信息、源代码托管网站上的源码，并分类储存，方便后续的分析工作。
